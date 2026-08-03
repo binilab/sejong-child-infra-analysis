@@ -1,0 +1,32 @@
+# 환경 변수 (DB 접속 정보 — 절대 커밋 금지)
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / 편집기
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 오피스 임시 잠금 파일
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# 중간 산출물 (파이프라인 실행 시 생성)
+data/processed/01_df_analysis_base.csv
+data/processed/02_df_analysis_scores.csv
+data/processed/03_df_analysis_equity.csv
+data/processed/04_analysis_highlights.csv
+data/processed/05_grouped_myeon_analysis.csv

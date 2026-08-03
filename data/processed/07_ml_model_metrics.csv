@@ -1,0 +1,3 @@
+﻿model,target,mae,r2,note
+RidgeCV,child_pop_0_12,1227.0542817025998,-0.5002401741233822,Leave-One-Out CV on grouped analysis units
+LogisticRegression,current_high_shortage_top_33pct,0.21995353250771887,0.5629786394684433,Label is demand_minus_infra >= 32.6567; Leave-One-Out predicted probability
