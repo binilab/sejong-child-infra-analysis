@@ -6,11 +6,6 @@
 
 2026 세종특별자치시 데이터·AI 활용 경진대회 · **본선 진출작**
 
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![pandas](https://img.shields.io/badge/pandas-2.3-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.8-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![PostGIS](https://img.shields.io/badge/PostgreSQL-PostGIS-336791?logo=postgresql&logoColor=white)](https://postgis.net/)
-[![Folium](https://img.shields.io/badge/Folium-map-77B829)](https://python-visualization.github.io/folium/)
 
 </div>
 
@@ -199,12 +194,12 @@ sejong-child-infra-analysis/
 
 | 문서 | 내용 |
 |---|---|
-| 📐 [**분석 방법론**](docs/methodology.md) | 지표 정의, 점수 산식, 지니계수, 면지역 보정 계산 순서, 모델 선택 근거 |
-| 📊 [**분석 결과**](docs/results.md) | 우선순위·형평성·균형도·미래예측 전체 결과와 정책 제안 |
-| 📖 [**데이터 사전**](docs/data-dictionary.md) | 원본 테이블·컬럼 설명, 산출 데이터 명세, 재현성 안내 |
-| 📝 [**개인 보고서**](docs/individual-report.md) | 본인 담당 파트(교육·놀이·형평성·우선순위) 상세 ([docx](docs/reports/individual-report.docx)) |
-| 📄 [최종 보고서](docs/reports/final-team-report.docx) · [발표자료](docs/reports/final-presentation.pdf) | 팀 제출 산출물 |
-| 🗺️ [인터랙티브 지도](assets/maps/07_priority_map.html) | 행정동별 부족 점수 지도 (다운로드 후 브라우저에서 열기) |
+|  [**분석 방법론**](docs/methodology.md) | 지표 정의, 점수 산식, 지니계수, 면지역 보정 계산 순서, 모델 선택 근거 |
+|  [**분석 결과**](docs/results.md) | 우선순위·형평성·균형도·미래예측 전체 결과와 정책 제안 |
+|  [**데이터 사전**](docs/data-dictionary.md) | 원본 테이블·컬럼 설명, 산출 데이터 명세, 재현성 안내 |
+|  [**개인 보고서**](docs/individual-report.md) | 본인 담당 파트(교육·놀이·형평성·우선순위) 상세 ([docx](docs/reports/individual-report.docx)) |
+|  [최종 보고서](docs/reports/final-team-report.docx) · [발표자료](docs/reports/final-presentation.pdf) | 팀 제출 산출물 |
+|  [인터랙티브 지도](assets/maps/07_priority_map.html) | 행정동별 부족 점수 지도 (다운로드 후 브라우저에서 열기) |
 
 ---
 
