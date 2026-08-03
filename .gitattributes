@@ -1,0 +1,2 @@
+# folium이 생성한 지도 산출물 — 직접 작성한 코드가 아니므로 언어 통계에서 제외
+assets/maps/*.html linguist-generated=true
