@@ -44,17 +44,6 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-**현재 저장소만으로는 00~07 노트북을 그대로 재실행할 수 없습니다.** 대회 당시 DB에 접속할 수 없어 `00`, `01`, `06`을 실행할 수 없고, `01`에서 만들던 기초 자료와 후속 중간 파일도 저장소에서 제외돼 있습니다. `06`은 macOS의 AppleGothic 폰트도 사용합니다.
-
-| 노트북 | 현재 없는 입력 파일 (`data/processed/`) | 생성 단계 |
-|---|---|---|
-| `02`, `05` | `01_df_analysis_base.csv` | `01` |
-| `03` | `02_df_analysis_scores.csv` | `02` |
-| `04` | `03_df_analysis_equity.csv` | `03` |
-| `07` | `05_grouped_myeon_analysis.csv` | `05` |
-
-기초 자료 `01_df_analysis_base.csv`를 확보하면 `02 → 03 → 04`와 `05 → 07` 순서로 중간 파일을 생성할 수 있습니다. `07`이 함께 읽는 `data/raw/clean_population_change.csv`는 포함돼 있습니다.
-
-저장된 [분석 결과](data/processed/)와 [그림](assets/)은 바로 확인할 수 있습니다. [면 지역 통합 우선순위 표](data/processed/05_grouped_myeon_priority.csv)에는 수요 점수의 세 입력값과 인프라 점수가 있어 부족 점수를 검산할 수 있습니다. 이 표는 `07`의 입력 파일과 열 구성이 다릅니다.
+대회 당시 DB에 접속할 수 없어 `00`, `01`, `06`은 다시 실행할 수 없습니다. `01`에서 만들던 `data/processed/01_df_analysis_base.csv`와 후속 중간 파일이 없어 `02~05`와 `07`도 저장소만으로는 실행할 수 없습니다. 저장된 [분석 결과](data/processed/)와 [그림](assets/)은 바로 볼 수 있고, [면 지역 통합 우선순위 표](data/processed/05_grouped_myeon_priority.csv)로 수요 점수와 부족 점수를 검산할 수 있습니다.
 
 코드는 [MIT License](LICENSE)입니다. 원자료는 세종시 공공데이터라 다시 쓸 때는 원래 이용 조건을 확인해 주세요.
